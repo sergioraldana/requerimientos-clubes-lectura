@@ -1,0 +1,24 @@
+@startuml app_movil_lector
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Lector" as Lector
+
+rectangle "Aplicación Móvil (Lector)" {
+    usecase "Registrar cuentas de\nusuario" as CU14
+    usecase "Inscribirse en clubes de\nlectura" as CU15
+    usecase "Registrar asistencia" as CU16
+    usecase "Proponer lecturas" as CU17
+    usecase "Votar por próximas\nlecturas" as CU18
+    usecase "Consultar perfil y\nprogresión (gamificación)" as CU19
+    usecase "Registrar avance de\nlectura" as CU20
+}
+
+Lector --> CU14
+Lector --> CU15
+Lector --> CU16
+Lector --> CU17
+Lector --> CU18
+Lector --> CU19
+Lector --> CU20
+@enduml

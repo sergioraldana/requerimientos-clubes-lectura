@@ -1,0 +1,18 @@
+@startuml administracion_central
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Administrador Biblioteca Central" as AdminCentral
+
+rectangle "Módulo Administración Central" {
+    usecase "Gestionar Nodos\nGestores" as CU01
+    usecase "Gestionar Cuentas de\nAdministradores de Unidad" as CU02
+    usecase "Configurar Sistema\nde Gamificación" as CU03
+    usecase "Consultar Dashboard\nEstadístico Global" as CU04
+}
+
+AdminCentral --> CU01
+AdminCentral --> CU02
+AdminCentral --> CU03
+AdminCentral --> CU04
+@enduml

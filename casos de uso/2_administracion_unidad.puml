@@ -1,0 +1,20 @@
+@startuml administracion_unidad
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Administrador de Unidad" as AdminUnidad
+
+rectangle "Módulo Administración de Unidad" {
+    usecase "Gestionar clubes de\nlectura" as CU05
+    usecase "Gestionar moderadores" as CU06
+    usecase "Aprobar sugerencias de\nlectura" as CU07
+    usecase "Consultar estadísticas de\nunidad" as CU08
+    usecase "Firmar diplomas" as CU09
+}
+
+AdminUnidad --> CU05
+AdminUnidad --> CU06
+AdminUnidad --> CU07
+AdminUnidad --> CU08
+AdminUnidad --> CU09
+@enduml

@@ -1,0 +1,18 @@
+@startuml operador_lectura
+left to right direction
+skinparam packageStyle rectangle
+
+actor "Moderador" as Mod
+
+rectangle "Módulo Operación de Clubes de Lectura" {
+    usecase "Programar sesiones de\nlectura" as CU10
+    usecase "Generar código QR\ndinámico de asistencia" as CU11
+    usecase "Generar código de\nasistencia manual" as CU12
+    usecase "Gestionar votaciones de\nlibros" as CU13
+}
+
+Mod --> CU10
+Mod --> CU11
+Mod --> CU12
+Mod --> CU13
+@enduml
